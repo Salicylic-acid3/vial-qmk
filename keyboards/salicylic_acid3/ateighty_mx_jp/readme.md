@@ -1,7 +1,7 @@
-# BeThirty Ortho MX
+# AtEightyMX JP
 
-30% ortholinear keyboard of the BeThirty series for MX-compatible switches.
-The MX version of [BeThirty Ortho](../bethirty_ortho/readme.md): same key layout (keymaps are interchangeable), different PCB and pin assignment.
+Split keyboard with overlapping key areas on both halves (JP layout) for MX-compatible switches.
+The MX version of [AtEighty JP](../ateighty_jp/readme.md): same key layout (keymaps are interchangeable), different PCB and pin assignment.
 
 * Keyboard Maintainer: [Salicylic-acid3](https://github.com/Salicylic-acid3)
 * Hardware Supported: RP2040
@@ -14,11 +14,11 @@ The ready-built firmware for this keyboard is on the [download page](https://kee
 
 Make example for this keyboard (after setting up your build environment):
 
-    make salicylic_acid3/bethirty_ortho_mx:multi-os
+    make salicylic_acid3/ateighty_mx_jp:multi-os
 
 Flashing example for this keyboard:
 
-    make salicylic_acid3/bethirty_ortho_mx:multi-os:flash
+    make salicylic_acid3/ateighty_mx_jp:multi-os:flash
 
 See the [build environment setup](https://docs.qmk.fm/#/getting_started_build_tools) and the [make instructions](https://docs.qmk.fm/#/getting_started_make_guide) for more information. Brand new to QMK? Start with our [Complete Newbs Guide](https://docs.qmk.fm/#/newbs).
 
@@ -26,6 +26,6 @@ See the [build environment setup](https://docs.qmk.fm/#/getting_started_build_to
 
 Enter the bootloader (a USB drive named `RPI-RP2`) in these ways:
 
-* **Bootmagic reset**: Hold down the key at (0,0) in the matrix (usually the top left key or Escape) and plug in the keyboard
+* **Bootmagic reset**: Hold down the key at (0,0) in the matrix (top left key) of the left half, or (6,0) of the right half, and plug in that half
 * **Keycode in layout**: Press the key mapped to `QK_BOOT` if it is available
 * **Physical reset button**: Double-press the reset button on the PCB, if it has one

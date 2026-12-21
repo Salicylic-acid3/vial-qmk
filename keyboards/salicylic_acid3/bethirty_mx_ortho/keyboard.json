@@ -1,6 +1,6 @@
 {
     "manufacturer": "Salicylic-acid3",
-    "keyboard_name": "bethirty_ortho_mx", 
+    "keyboard_name": "bethirty_mx_ortho", 
     "maintainer": "Salicylic-acid3",
     "bootloader": "rp2040",
     "diode_direction": "COL2ROW",
